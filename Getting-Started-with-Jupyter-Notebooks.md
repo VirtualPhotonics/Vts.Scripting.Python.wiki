@@ -1,4 +1,4 @@
-# Getting Started with VTS in Jupyter Notebooks
+# Using VTS in a Jupyter Notebook
 
 This information will likely change as more support for `python` and `.NET` is introduced.  
 
