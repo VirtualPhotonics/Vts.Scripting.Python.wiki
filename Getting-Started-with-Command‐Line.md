@@ -47,7 +47,7 @@ Use the path for python on your system  (`which python3` will tell you)
 
 ### Step 5: Run programs
 
-To run .py scripts in this repository change directory to folder
+To run .py scripts in this repository change directory to folder and run script
 
     cd forward-solvers
     python3 r-of-rho.py
