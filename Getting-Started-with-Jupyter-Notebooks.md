@@ -58,7 +58,7 @@ The final test is importing from `Vts.dll`
 
 where, of course, "/path/to" above has been adapted to your system
 
-### Step 4: Run programs
+### Step 5: Run programs
 
 To run `VTS` programs in `python` include the following the header
 
