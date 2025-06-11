@@ -45,9 +45,16 @@ Get the latest VTS libraries for the specific platform from [releases](https://g
     
 Use the path for python on your system  (`which python3` will tell you)
 
-### Step 4: Run programs
+### Step 5: Run programs
 
-To run `VTS` programs in `python3` include the following the header
+To run .py scripts in this repository change directory to folder
+
+    cd forward-solvers
+    python3 r-of-rho.py
+
+These commands can be run on Linux or on Windows within a PowerShell window.
+
+To create new scripts that access the `VTS` library include the following the header
 
 ```
     import clr
