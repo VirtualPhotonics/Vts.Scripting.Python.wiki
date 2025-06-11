@@ -28,7 +28,7 @@ Install pip
 
 ### Step 3: Download the VTS libraries
 
-Get the latest VTS libraries for the specific platform from [releases](https://github.com/VirtualPhotonics/Vts.Scripting.Python/releases) and extract them into the **libraries** folder under **scripting**. 
+Get the latest VTS libraries for the specific platform from [releases](https://github.com/VirtualPhotonics/Vts.Scripting.Python/releases) and extract them into the **libraries** folder under **Vts.Scripting.Python**. 
 
 ### Step 4: Install pythonnet, numpy, plotly, scipy (list may grow as we add examples)
 
@@ -37,7 +37,7 @@ Get the latest VTS libraries for the specific platform from [releases](https://g
     pip install plotly
     pip install scipy
 
-***Note for MacOS and Linux:*** Because `pythonnet` under macOS (or linux) defaults to `mono`, two more things need to added to `~/.bash_profile`
+***Note for MacOS and Linux:*** Because `pythonnet` under macOS (or linux) defaults to `mono`, two more things need to added to `~/.bashrc`
 
     export PYTHONNET_RUNTIME=coreclr
     export PYTHONNET_PYDLL=/usr/local/bin/python3 (MacOS)
