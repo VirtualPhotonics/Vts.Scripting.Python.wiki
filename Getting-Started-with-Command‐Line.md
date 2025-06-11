@@ -13,7 +13,7 @@ https://dotnet.microsoft.com/en-us/download/dotnet/8.0
 
 ***On Ubuntu Linux:***
 
-Do not forget to update your `~/.bash_profile` or whatever you use so that this directory is in your path.  Also define `DOTNET_ROOT` 
+Do not forget to update your `~/.bashrc` or whatever you use so that this directory is in your path.  Also define `DOTNET_ROOT` 
 
     export DOTNET_ROOT=/usr/share/dotnet
     PATH=$PATH:$DOTNET_ROOT
