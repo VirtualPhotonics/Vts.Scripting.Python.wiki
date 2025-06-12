@@ -57,6 +57,8 @@ These commands can be run on Linux or on Windows within a PowerShell window.
 To create new scripts that access the `VTS` library include the following the header
 
 ```
+    from pythonnet import load
+    load('coreclr')
     import clr
     import os
     file = '../libraries/Vts.dll'
