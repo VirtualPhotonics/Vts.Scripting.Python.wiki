@@ -84,3 +84,13 @@ To run `VTS` programs in `python` include the following the header
     from Vts.MonteCarlo.PostProcessing import *
     from System import Array, Double
 ```
+
+Start PowerShell and to bring up Jupyter Notebook run
+
+    python -m notebook
+
+This will create a tab in your local browser with Files from PowerShell current directory folder.  Click on any file ending in *.ipynb.  Click on any "Code" segment "[]:" to execute. 
+
+### Step 6: Submitting new code or code changes to GitHub repository
+
+Before submitting any code to GitHub that has been executed in Jupyter Notebooks, run "Kernel->Restart Kernel and Clear Outputs of All Cells...".  This will clear code of any output and/or binary content.
