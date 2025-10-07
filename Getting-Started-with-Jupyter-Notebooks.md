@@ -91,6 +91,6 @@ Start PowerShell and to bring up Jupyter Notebook run
 
 This will create a tab in your local browser with Files from PowerShell current directory folder.  Click on any file ending in *.ipynb.  Click on any "Code" segment "[]:" to execute. 
 
-### Step 6: Submitting new code or code changes to GitHub repository
+### Step 6: Submit new code or code changes to GitHub repository
 
-Before submitting any code to GitHub that has been executed in Jupyter Notebooks, run "Kernel->Restart Kernel and Clear Outputs of All Cells...".  This will clear code of any output and/or binary content.
+Before submitting any code to GitHub that has been executed in Jupyter Notebooks, run "Kernel->Restart Kernel and Clear Outputs of All Cells...".  This will clear code of any output and/or binary content.  **This is critical so that large files are not pushed to the repository.**
