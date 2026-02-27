@@ -4,11 +4,11 @@ This information will likely change as more support for `python` and `.NET` is i
 
 ## Installation details
 
-### Step 1: Install .NET 8
+### Step 1: Install .NET 10
 
 You will need version 8 of .NET which is available from Microsoft below
 
-https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
 
 ***On Ubuntu Linux:***
@@ -50,7 +50,7 @@ Use the path for python on your system  (`which python3` will tell you)
 To run .py scripts in this repository change directory to folder and run script
 
     cd forward-solvers
-    python3 r-of-rho.py
+    python r-of-rho.py
 
 These commands can be run on Linux or on Windows within a PowerShell window.
 
