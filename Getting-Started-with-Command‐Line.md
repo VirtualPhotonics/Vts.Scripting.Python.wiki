@@ -6,7 +6,7 @@ This information will likely change as more support for `python` and `.NET` is i
 
 ### Step 1: Install .NET 10
 
-You will need version 8 of .NET which is available from Microsoft below
+You will need version 10 of .NET which is available from Microsoft below
 
 https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 
