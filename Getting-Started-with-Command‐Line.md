@@ -37,6 +37,7 @@ Get the latest VTS libraries for the specific platform from [releases](https://g
     pip install numpy
     pip install plotly
     pip install scipy
+    pip install matplotlib
 
 ***Note for MacOS and Linux:*** Because `pythonnet` under macOS (or linux) defaults to `mono`, two more things need to added to `~/.bashrc`
 
