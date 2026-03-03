@@ -1,6 +1,7 @@
 ## Using VTS with Python Scripts
 
 This information will likely change as more support for `python` and `.NET` is introduced.  
+Note: please use python version 3.13 because 3.14 does not have pythonnet support yet.
 
 ## Installation details
 
